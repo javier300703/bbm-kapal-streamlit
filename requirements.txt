@@ -1,0 +1,9 @@
+streamlit
+requests
+geopy
+matplotlib
+pandas
+folium
+streamlit-folium
+numpy
+searoute
